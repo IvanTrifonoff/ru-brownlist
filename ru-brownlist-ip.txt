@@ -154,3 +154,5 @@
 51.250.74.170
 # 130.193.49.173 — RU-YANDEXCLOUD-20111026, YandexCloud Yandex.Cloud LLC, AS200350, RU — RU IP → geoip:ru → direct
 130.193.49.173
+# 85.198.77.99 — RU-WILDBERRIES-20050131, Wildberries-AS LLC Wildberries, AS57073, RU — RU IP → geoip:ru → direct
+85.198.77.99
